@@ -5,9 +5,46 @@
   <img src="img/capa-d-en.webp" width="100%" alt="Thiago Rosa. Websites, systems and automation. Founder of Whalio. On the side, three 3D websites: a car drawn with light, a building seen from the inside and a burger that comes apart.">
 </picture>
 
-I build websites, systems and software for businesses at **[Whalio](https://whalio.com.br/en/)**, in Brazil. The three moving projects above are live: open them on a computer and play with them using your mouse.
+# Hi, I'm Thiago Rosa 👋
 
-[Whalio website](https://whalio.com.br/en/) · [Instagram](https://www.instagram.com/whalio.dev/) · [Português](README.md)
+[Ler em português](README.md)
+
+## About me
+
+I'm the founder of **[Whalio](https://whalio.com.br/en/)**, in Brazil, where I build websites, systems and automation for businesses.
+
+I work from screen design to publishing. I also make Windows programs and animations with code. The three moving projects in the cover are live: open them on a computer and play with them using your mouse.
+
+## Technologies
+
+**Languages**
+
+<p>
+<img src="img/selos/typescript.svg" height="28" alt="TypeScript">
+<img src="img/selos/javascript.svg" height="28" alt="JavaScript">
+<img src="img/selos/python.svg" height="28" alt="Python">
+<img src="img/selos/csharp.svg" height="28" alt="C#">
+</p>
+
+**Websites and interfaces**
+
+<p>
+<img src="img/selos/astro.svg" height="28" alt="Astro">
+<img src="img/selos/react.svg" height="28" alt="React">
+<img src="img/selos/three.svg" height="28" alt="Three.js">
+<img src="img/selos/tailwind.svg" height="28" alt="Tailwind CSS">
+<img src="img/selos/gsap.svg" height="28" alt="GSAP">
+</p>
+
+**Data, testing and publishing**
+
+<p>
+<img src="img/selos/supabase.svg" height="28" alt="Supabase">
+<img src="img/selos/docker.svg" height="28" alt="Docker">
+<img src="img/selos/cloudflare.svg" height="28" alt="Cloudflare">
+<img src="img/selos/playwright.svg" height="28" alt="Playwright">
+<img src="img/selos/git.svg" height="28" alt="Git">
+</p>
 
 ## Live projects
 
@@ -71,4 +108,11 @@ Whalio's videos are drawn in JavaScript, frame by frame, inside the browser: cha
 - **Only measured numbers.** If I did not measure it, I do not write it.
 - **AI as a tool.** I code with Claude Code and Codex. The decisions and the final check are mine.
 
-The product code lives in private repositories. Want to see how something was made or talk about a project? [Get in touch through the website](https://whalio.com.br/en/#contact).
+## Contact
+
+The product code lives in private repositories. Want to see how something was made or talk about a project? Get in touch:
+
+<p>
+<a href="https://whalio.com.br/en/#contact"><img src="img/selos/site.svg" height="28" alt="whalio.com.br"></a>
+<a href="https://www.instagram.com/whalio.dev/"><img src="img/selos/instagram.svg" height="28" alt="Instagram"></a>
+</p>

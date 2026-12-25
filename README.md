@@ -5,9 +5,46 @@
   <img src="img/capa-d-pt.webp" width="100%" alt="Thiago Rosa. Sites, sistemas e automações. Fundador da Whalio. Ao lado, três sites em 3D: um carro desenhado com luz, um prédio visto por dentro e um hambúrguer que se desmonta.">
 </picture>
 
-Crio sites, sistemas e programas para negócios pela **[Whalio](https://whalio.com.br)**. Os três projetos em movimento aí em cima estão no ar: abra no computador e mexa neles com o mouse.
+# Olá, eu sou o Thiago Rosa 👋
 
-[Site da Whalio](https://whalio.com.br) · [Instagram](https://www.instagram.com/whalio.dev/) · [English](README.en.md)
+[Read in English](README.en.md)
+
+## Sobre mim
+
+Sou o fundador da **[Whalio](https://whalio.com.br)**, onde crio sites, sistemas e automações para negócios.
+
+Trabalho do desenho da tela até a publicação. Também faço programas de Windows e animações em código. Os três projetos em movimento na capa estão no ar: abra no computador e mexa neles com o mouse.
+
+## Tecnologias
+
+**Linguagens**
+
+<p>
+<img src="img/selos/typescript.svg" height="28" alt="TypeScript">
+<img src="img/selos/javascript.svg" height="28" alt="JavaScript">
+<img src="img/selos/python.svg" height="28" alt="Python">
+<img src="img/selos/csharp.svg" height="28" alt="C#">
+</p>
+
+**Sites e interfaces**
+
+<p>
+<img src="img/selos/astro.svg" height="28" alt="Astro">
+<img src="img/selos/react.svg" height="28" alt="React">
+<img src="img/selos/three.svg" height="28" alt="Three.js">
+<img src="img/selos/tailwind.svg" height="28" alt="Tailwind CSS">
+<img src="img/selos/gsap.svg" height="28" alt="GSAP">
+</p>
+
+**Dados, testes e publicação**
+
+<p>
+<img src="img/selos/supabase.svg" height="28" alt="Supabase">
+<img src="img/selos/docker.svg" height="28" alt="Docker">
+<img src="img/selos/cloudflare.svg" height="28" alt="Cloudflare">
+<img src="img/selos/playwright.svg" height="28" alt="Playwright">
+<img src="img/selos/git.svg" height="28" alt="Git">
+</p>
 
 ## No ar
 
@@ -71,4 +108,11 @@ Os vídeos da Whalio são desenhados em JavaScript, quadro a quadro, dentro do n
 - **Número, só medido.** Se eu não medi, não escrevo.
 - **IA como ferramenta.** Programo com Claude Code e Codex. A decisão e a conferência final são minhas.
 
-O código dos produtos fica em repositórios privados. Quer ver como algo foi feito ou conversar sobre um projeto? [Fale comigo pelo site](https://whalio.com.br/#contato).
+## Contato
+
+O código dos produtos fica em repositórios privados. Quer ver como algo foi feito ou conversar sobre um projeto? Fale comigo:
+
+<p>
+<a href="https://whalio.com.br/#contato"><img src="img/selos/site.svg" height="28" alt="whalio.com.br"></a>
+<a href="https://www.instagram.com/whalio.dev/"><img src="img/selos/instagram.svg" height="28" alt="Instagram"></a>
+</p>
