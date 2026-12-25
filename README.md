@@ -114,5 +114,6 @@ O código dos produtos fica em repositórios privados. Quer ver como algo foi fe
 
 <p>
 <a href="https://whalio.com.br/#contato"><img src="img/selos/site.svg" height="28" alt="whalio.com.br"></a>
+<a href="https://www.linkedin.com/in/thiago-rosa-a97934458/"><img src="img/selos/linkedin.svg" height="28" alt="LinkedIn"></a>
 <a href="https://www.instagram.com/whalio.dev/"><img src="img/selos/instagram.svg" height="28" alt="Instagram"></a>
 </p>
